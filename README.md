@@ -11,7 +11,7 @@
 
 ## 🛰️ 我的项目
 
-### [海哥网络检测 · Android](https://github.com/lishihai949/haige-network-check)
+### [海哥网络检测 · Android](https://github.com/lishihai949/haige-network-check-android)
 
 原生安卓深度网络检测：公网 IPv4 / IPv6、IP 风险原始字段、DNS 泄露、系统 DNS / VPN / Private DNS、DoH 测速、解析异常和 HTTPS 网络质量。
 
